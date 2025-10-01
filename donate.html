@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Donate - Miyyeti Allah Kautal Hore</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="Styles/donate.css">
+</head>
+<body>
+    <div class="container">
+        <div class="donation-header">
+            <h1>Support Our Cause</h1>
+            <p>Your donation helps us preserve and promote Fulani culture, support our community initiatives, and create a better future for generations to come.</p>
+        </div>
+        
+        <div class="donation-options">
+            <div class="donation-option">
+                <div class="donation-icon">
+                    <i class="fas fa-mobile-alt"></i>
+                </div>
+                <h3>Airtime Donationx</h3>
+                <p>Subscribe to our daily SMS updates and support our cause with a small daily donation.</p>
+                <div class="price">₦50/day</div>
+                <button class="donate-btn" data-type="sms">Donate via SMS</button>
+            </div>
+            
+            <div class="donation-option">
+                <div class="donation-icon">
+                    <i class="fas fa-university"></i>
+                </div>
+                <h3>Bank Transfer</h3>
+                <p>Make a direct bank transfer to our account. Any amount is appreciated and will make a difference.</p>
+                <div class="price">One-time donation</div>
+                <button class="donate-btn" data-type="bank">Donate via Transfer</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Donation Modal -->
+    <div class="modal" id="donationModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Support Our Cause</h2>
+                <span class="close-modal">&times;</span>
+            </div>
+            
+            <div class="modal-tabs">
+                <div class="modal-tab active" data-tab="sms">Airtime Donation</div>
+                <div class="modal-tab" data-tab="bank">Bank Transfer</div>
+            </div>
+            
+            <div class="modal-body">
+                <!-- SMS Donation Tab -->
+                <div class="tab-content active" id="sms-tab">
+                    <div class="instructions">
+                        <h3>How to subscribe:</h3>
+                        <ol>
+                            <li><strong>MTN:</strong>  <span>Text DONATE MAKH to 12345</span> <button class="copy-btn" data-text="DONATE MAKH to 12345">Copy</button></li>
+                            <li><strong>Airtel:</strong> <span>Text DONATE MAKH to 54321</span> <button class="copy-btn" data-text="DONATE MAKH to 54321">Copy</button></li>
+                            <li><strong>Glo:</strong> <span>Text DONATE MAKH to 67890</span> <button class="copy-btn" data-text="DONATE MAKH to 67890">Copy</button></li>
+                            <li><strong>9mobile:</strong> <span>Text DONATE MAKH to 68755</span> <button class="copy-btn" data-text="DONATE MAKH to 68755">Copy</button></li>
+                            <li>You will be charged ₦50 daily</li>
+                        </ol>
+                    </div>
+                    
+                    <form id="sms-form">
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" placeholder="e.g. 08012345678" required>
+                        </div>
+                        
+                        <button type="submit" class="submit-btn">Subscribe Now</button>
+                    </form>
+                </div>
+                
+                <!-- Bank Transfer Tab -->
+                <div class="tab-content" id="bank-tab">
+                    <div class="bank-details">
+                        <h3>Account Details</h3>
+                        <div class="bank-detail">
+                            <span class="label">Bank Name:</span>
+                            <span class="value">First Bank of Nigeria</span>
+                        </div>
+                        <div class="bank-detail">
+                            <span class="label">Account Name:</span>
+                            <span class="value">Miyyeti Allah Kautal Hore</span>
+                        </div>
+                        <div class="bank-detail">
+                            <span class="label">Account Number:</span>
+                            <span class="value">2034567890 <button class="copy-btn" data-copy="2034567890">Copy</button></span>
+                        </div>
+                    </div>
+                    
+                    <div class="instructions">
+                        <p>After making your transfer, please send proof of payment to <strong>finance@kautalhore.org</strong> or WhatsApp to <strong>+234 903 516 4232</strong> for proper documentation and receipt.</p>
+                    </div>
+                </div>
+                
+                <!-- Success Message -->
+                <div class="success-message" id="success-message">
+                    <div class="success-icon">
+                        <i class="fas fa-check-circle"></i>
+                    </div>
+                    <h3>Thank You!</h3>
+                    <p>Your donation is greatly appreciated. You will receive a confirmation message shortly.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Contact Us</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> Maliya Cattle market, KM 22 Abuja-Keffi Express way Tudun-Wada, Karu LGC, Nasarawa State Nigeria.</p>
+                    <p><i class="fas fa-phone"></i> +234 903 516 4232</p>
+                    <p><i class="fas fa-envelope"></i> info@kautalhore.org</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <a href="index.html">Home</a>
+                    <a href="about.html">About Us</a>
+                    <a href="culture.html">Our Values</a>
+                    <a href="events.html">Events</a>
+                </div>
+                <div class="footer-section">
+                    <h3>Follow Us</h3>
+                    <div class="socials">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Miyyeti Allah Kautal Hore Fulani Socio-Cultural Association. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+     <script src="javascript/donate.js"></script>
+</body>
+</html>

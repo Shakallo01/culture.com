@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Events - Miyyeti Allah Kautal Hore</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="Styles/events.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="header-top">
+                <div class="logo-container">
+                    <a href="index.html" style="display: flex; align-items: center; text-decoration: none; color: inherit;">
+                        <div class="logo-img">
+                        <img src="images/logo.png" alt="C.O.P.E.R Logo">
+                    </div>
+                        <div>
+                            <div class="logo-text">Miyyeti Allah</div>
+                            <div class="logo-subtext">Fulani Socio-Cultural Association</div>
+                        </div>
+                    </a>
+                </div>
+                <div class="language-selector">
+                    <i class="fas fa-globe"></i> English | Fulfulde
+                </div>
+            </div>
+        </div>
+        
+        <!-- Hamburger Menu -->
+        <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+        
+        <nav id="nav">
+            <ul class="nav-list">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="culture.html">Culture & Values</a></li>
+                <li><a href="events.html" class="active">Events</a></li>
+                <li><a href="donate.html" class="header-donate-btn">Donate Now</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Page Header -->
+    <div style=" background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('../images/hqr.jpg') no-repeat center center/cover;" class="page-header">
+        <div class="container">
+            <h1>Upcoming Events</h1>
+        </div>
+    </div>
+
+    <!-- Donate Banner -->
+    <div class="container">
+        <div class="donate-banner">
+            <h2>Support Our Events & Programs</h2>
+            <p>Your donation helps us organize cultural events, educational programs, and community initiatives that preserve and promote Fulani heritage.</p>
+            <a href="donate.html" class="donate-btn">Donate Now <i class="fas fa-heart"></i></a>
+        </div>
+    </div>
+
+    <!-- Events Filter -->
+    <div class="container">
+        <div class="events-filter">
+            <button class="filter-btn active" data-filter="all">All Events</button>
+            <button class="filter-btn" data-filter="upcoming">Upcoming</button>
+            <button class="filter-btn" data-filter="past">Past Events</button>
+            <button class="filter-btn" data-filter="cultural">Cultural</button>
+            <button class="filter-btn" data-filter="educational">Educational</button>
+            <button class="filter-btn" data-filter="community">Community</button>
+        </div>
+    </div>
+
+    <!-- Upcoming Events Section -->
+    <section class="upcoming-events">
+        <div class="container">
+            <h2 class="section-title">Upcoming Events</h2>
+            <div class="events-grid">
+                <!-- Event 1 -->
+                <div class="event-card" data-category="upcoming cultural">
+                    <div class="event-image">
+                        <img src="images/group.jpg" alt="National Cultural Festival">
+                    </div>
+                    <div class="event-date">
+                        <span class="event-day">15</span>
+                        <span class="event-month">JAN 2026</span>
+                    </div>
+                    <div class="event-content">
+                        <span class="event-category category-cultural">Cultural Festival</span>
+                        <h3 class="event-title">National Cultural Festival</h3>
+                        <div class="event-meta">
+                            <span><i class="fas fa-map-marker-alt"></i> Abuja National Stadium</span>
+                            <span><i class="fas fa-clock"></i> 10:00 AM</span>
+                        </div>
+                        <p class="event-description">Join us for a celebration of Fulani culture featuring traditional music, dance, poetry, and cuisine. This annual event brings together Fulani communities from across Nigeria.</p>
+                        <a href="#" class="btn">Register Now</a>
+                    </div>
+                </div>
+                
+                <!-- Event 2 -->
+                <div class="event-card" data-category="upcoming educational">
+                    <div class="event-image">
+                        <img src="images/logo.png" alt="Youth Leadership Workshop">
+                    </div>
+                    <div class="event-date">
+                        <span class="event-day">22</span>
+                        <span class="event-month">MAY 2026</span>
+                    </div>
+                    <div class="event-content">
+                        <span class="event-category category-educational">Educational</span>
+                        <h3 class="event-title">Youth Leadership Workshop</h3>
+                        <div class="event-meta">
+                            <span><i class="fas fa-map-marker-alt"></i> Maliya Karu, Nasarawa State</span>
+                            <span><i class="fas fa-clock"></i> 9:00 AM</span>
+                        </div>
+                        <p class="event-description">Empowering the next generation of Fulani leaders through skills development, cultural education, and leadership training. Open to ages 18-30.</p>
+                        <a href="#" class="btn">Learn More</a>
+                    </div>
+                </div>
+                
+                <!-- Event 3 -->
+                <div class="event-card" data-category="upcoming community">
+                    <div class="event-image">
+                        <img src="images/meeting.jpg" alt="Community Dialogue Session">
+                    </div>
+                    <div class="event-date">
+                        <span class="event-day">05</span>
+                        <span class="event-month">Nov 2025</span>
+                    </div>
+                    <div class="event-content">
+                        <span class="event-category category-community">Community</span>
+                        <h3 class="event-title">Community Dialogue Session</h3>
+                        <div class="event-meta">
+                            <span><i class="fas fa-map-marker-alt"></i> Maliya Karu, Nasarawa State</span>
+                            <span><i class="fas fa-clock"></i> 2:00 PM</span>
+                        </div>
+                        <p class="event-description">A virtual dialogue session focusing on challenges facing pastoral communities and strategies for sustainable development and peaceful coexistence.</p>
+                        <a href="#" class="btn">Join Meeting</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter">
+        <div class="container">
+            <h2 class="section-title">Stay Updated</h2>
+            <p>Subscribe to our newsletter to receive updates about upcoming events and activities</p>
+            <form class="newsletter-form">
+                <input type="email" class="newsletter-input" placeholder="Enter your email address" required>
+                <button type="submit" class="newsletter-btn">Subscribe</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Contact Us</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> Maliya Cattle market, KM 22 Abuja-Keffi Express way Tudun-Wada, Karu LGC, Nasarawa State Nigeria.</p>
+                    <p><i class="fas fa-phone"></i> +234 903 516 4232</p>
+                    <p><i class="fas fa-envelope"></i> info@kautalhore.org</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <a href="index.html">Home</a>
+                    <a href="about.html">About Us</a>
+                    <a href="culture.html">Our Values</a>
+                    <a href="events.html">Events</a>
+                    <a href="donate.html" style="color: var(--secondary); font-weight: bold;">Donate Now</a>
+                </div>
+                <div class="footer-section">
+                    <h3>Follow Us</h3>
+                    <div class="socials">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Miyyeti Allah Kautal Hore Fulani Socio-Cultural Association. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+     <script src="javascript/events.js"></script>
+</body>
+</html>
